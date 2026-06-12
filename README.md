@@ -28,3 +28,7 @@ Reinicie a API (store limpo) e, em outro terminal no repo:
 ```bash
 autograde validar 4.1
 ```
+
+## Notas
+
+Reinicie a API antes de `autograde validar 4.1` para o store voltar vazio (id=1).
